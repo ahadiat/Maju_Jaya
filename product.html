@@ -1,0 +1,224 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Menu & Ordering | Maju Jaya</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Lilex:ital,wght@0,100..700;1,100..700&family=Sour+Gummy:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+    <link rel="icon" type="image/png" href="https://pbs.twimg.com/media/G-6_N7IWMAApQCB?format=png&name=small">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <style>
+        :root {
+            --primary: #E63946;
+            --secondary: #F4A261;
+            --accent: #2A9D8F;
+            --background: #FFF8F0;
+            --dark: #2B2B2B;
+            --white: #FFFFFF;
+        }
+
+        body {
+           
+            background: var(--background);
+            color: var(--dark);
+            margin: 0;
+            padding: 100px 5% 50px; /* Space for Navbar */
+        }
+
+        h1 { text-align: center; font-family: 'Playfair Display', serif; color: var(--primary); margin-bottom: 40px; }
+
+       
+    </style>
+</head>
+<body>
+
+    <nav id="mainNav">
+        <a href="./index.html" class="logo">Maju <span>Jaya</span></a>
+    
+        <ul class="nav-links" id="navLinks">
+            <li><a href="./index.html">Home</a></li>
+            <li><a href="./product.html">Product</a></li>
+            <li><a href="./gallery.html">Gallery</a></li>
+            <li><a href="./contact.html">Contact</a></li>
+            <li><a href="./product.html" class="nav-cta">Order Online</a></li>
+        </ul>
+    
+        <div class="burger" onclick="toggleMenu()">
+            <i class="fas fa-bars"></i>
+        </div>
+    </nav>
+
+    <h1 >Maju Jaya Menu</h1>
+
+    <div class="product-grid">
+        <div class="product-card">
+            <img src="https://cdn.store-assets.com/s/747859/i/92174749.jpeg?width=1024" alt="kerepok ikan ori">
+            <div class="product-info">
+                <h3>Kerepok Ikan Original</h3>
+                <span class="price-tag" id="price-latte">RM 12.00</span>
+                
+                <div class="size-selector">
+                    <input type="radio" name="latte" id="l-reg" value="Regular" data-price="12" checked onclick="updateUIPrice('latte')">
+                    <label for="l-reg">Regular</label>
+                    
+                    <input type="radio" name="latte" id="l-large" value="Large" data-price="16" onclick="updateUIPrice('latte')">
+                    <label for="l-large">Large</label>
+                </div>
+
+                <button class="add-btn" onclick="addToCart('Charcoal Latte', 'latte')">Add to Bag</button>
+            </div>
+        </div>
+
+        <div class="product-card">
+            <img src="https://ekan.com.my/app/api/v1/attachments/download/1of14mpE9nvT4_obF0WKBB" alt="kerepok ikan pedas">
+            <div class="product-info">
+                <h3>Kerepok Ikan Pedas</h3>
+                <span class="price-tag" id="price-bowl">RM 18.00</span>
+                
+                <div class="size-selector">
+                    <input type="radio" name="bowl" id="b-reg" value="Standard" data-price="18" checked onclick="updateUIPrice('bowl')">
+                    <label for="b-reg">Standard</label>
+                    
+                    <input type="radio" name="bowl" id="b-pro" value="Pro-Portion" data-price="25" onclick="updateUIPrice('bowl')">
+                    <label for="b-pro">Pro-Portion</label>
+                </div>
+
+                <button class="add-btn" onclick="addToCart('Harvest Bowl', 'bowl')">Add to Bag</button>
+            </div>
+        </div>
+        <div class="product-card">
+            <img src="https://img.lazcdn.com/g/p/6c95809b877a1d2da189875d9108c5ab.jpg_720x720q80.jpg" alt="kerepok ikan Cheese">
+            <div class="product-info">
+                <h3>Kerepok Ikan Cheese</h3>
+                <span class="price-tag" id="price-bowl">RM 18.00</span>
+                
+                <div class="size-selector">
+                    <input type="radio" name="bowl" id="b-reg" value="Standard" data-price="18" checked onclick="updateUIPrice('bowl')">
+                    <label for="b-reg">Standard</label>
+                    
+                    <input type="radio" name="bowl" id="b-pro" value="Pro-Portion" data-price="25" onclick="updateUIPrice('bowl')">
+                    <label for="b-pro">Pro-Portion</label>
+                </div>
+
+                <button class="add-btn" onclick="addToCart('Harvest Bowl', 'bowl')">Add to Bag</button>
+            </div>
+        </div>
+        <div class="product-card">
+            <img src="https://cdn1.npcdn.net/images/7b9defbd090ce13e0b78ef9c3784a596_1751860885.webp?md5id=07b4498a303789d2829445c725dae35a&new_width=1000&new_height=1000&size=max&w=1750759367&from=png&type=1" alt="kerepok ikan BBQ">
+            <div class="product-info">
+                <h3>Kerepok Ikan BBQ</h3>
+                <span class="price-tag" id="price-bowl">RM 18.00</span>
+                
+                <div class="size-selector">
+                    <input type="radio" name="bowl" id="b-reg" value="Standard" data-price="18" checked onclick="updateUIPrice('bowl')">
+                    <label for="b-reg">Standard</label>
+                    
+                    <input type="radio" name="bowl" id="b-pro" value="Pro-Portion" data-price="25" onclick="updateUIPrice('bowl')">
+                    <label for="b-pro">Pro-Portion</label>
+                </div>
+
+                <button class="add-btn" onclick="addToCart('Harvest Bowl', 'bowl')">Add to Bag</button>
+            </div>
+        </div>
+    </div>
+
+    <div id="cart-drawer" class="minimized">
+        <div class="cart-header" onclick="toggleCart()">
+            <span><i class="fas fa-shopping-bag"></i> (<span id="cart-count">0</span>) Items</span>
+            <i class="fas fa-expand-alt" id="cart-toggle-icon"></i>
+        </div>
+        <div class="cart-content" id="cart-items">
+            </div>
+        <div class="cart-footer" id="cart-footer" style="display: none;">
+            <div style="display:flex; justify-content:space-between; margin-bottom:15px; font-weight:bold;">
+                <span>Total:</span>
+                <span id="cart-total">RM 0.00</span>
+            </div>
+            <button class="checkout-btn" onclick="checkoutWhatsApp()">
+                <i class="fab fa-whatsapp"></i> Order via WhatsApp
+            </button>
+        </div>
+    </div>
+<div style="margin-top: 50px;">
+    <section class="copy-section">
+        <div class="copy-content">
+            <span style="color: var(--secondary); font-weight: 700; text-transform: uppercase; letter-spacing: 2px;">The Secret in the Crunch</span>
+            <h2>Not Just a Snack, <br>It's a Heritage.</h2>
+            
+            <p>
+                Why settle for mass-produced chips when you can have snacks crafted with soul? At <strong>Maju Jaya</strong>, our fish snacks are made from fresh, local catch—never frozen, never artificial. 
+            </p>
+            
+            <div class="highlight-box">
+                "We spent 6 months perfecting the 'Pedas' blend. It’s not just heat; it’s a slow-burn journey of spices that reminds you of home-cooked sambal."
+            </div>
+    
+            <p>
+                Whether it's the golden, hand-cut precision of our Potato Crisps or the savory, umami-rich snap of our Fish Snacks, we guarantee one thing: <strong>You won't stop at just one bag.</strong>
+            </p>
+    
+            <div class="feature-tags">
+                <div class="tag">#NoPreservatives</div>
+                <div class="tag">#FreshCatchDaily</div>
+                <div class="tag">#LocalIngredients</div>
+            </div>
+        </div>
+    
+        <div class="copy-image-grid">
+            <img src="https://images.unsplash.com/photo-1613946069412-38f7f1ff0b65?w=500" alt="Fresh Spices">
+            <img src="https://images.unsplash.com/photo-1599490659213-e2b9527bb087?w=500" alt="Crispy Snacks" style="margin-top: 30px;">
+        </div>
+    </section>
+
+    <footer>
+        <div class="footer-container">
+            <div class="footer-brand">
+                <h2>Maju <span>Jaya</span></h2>
+                <p>Crafting the finest local snacks and beverages since 2020. We bring the authentic taste of Terengganu heritage right to your doorstep, one crunch at a time.</p>
+                <div class="footer-brand1" style="margin-top: 20px; display: flex; gap: 15px; font-size: 1.2rem;">
+                    <a href="https://www.facebook.com/share/1B22BQZrFL/?mibextid=wwXIfr" style="color: var(--white);"><i class="fab fa-facebook-f"></i></a>
+                    <a href="https://www.instagram.com/keropokmajujaya?igsh=aDJpcDh3eHUyc2hz&utm_source=qr" style="color: var(--white);"><i class="fab fa-instagram"></i></a>
+                    <a href="https://www.tiktok.com/@keropokmajujaya?_r=1&_t=ZS-933UFDIUuKD" style="color: var(--white);"><i class="fab fa-tiktok"></i></a>
+                </div>
+            </div>
+    
+            <div class="footer-links">
+                <h3>Explore</h3>
+                <ul>
+                    <li><a href="./index.html">Home</a></li>
+                    <li><a href="./product.html">Our Product</a></li>
+                    <li><a href="./gallery.html">Gallery</a></li>
+                    <li><a href="./contact.html">Contact</a></li>
+                </ul>
+            </div>
+    
+            <div class="footer-links">
+                <h3>Support</h3>
+                <ul>
+                    <li><a href="#">FAQ</a></li>
+                    <li><a href="#">Shipping Policy</a></li>
+                    <li><a href="#">Bulk Orders</a></li>
+                    <li><a href="#">Privacy Policy</a></li>
+                </ul>
+            </div>
+    
+            <div class="footer-newsletter">
+                <h3>Stay Tasty!</h3>
+                <p style="color: #bbb; font-size: 0.85rem;">Subscribe to get notified about new flavors and flash sales.</p>
+                <form class="newsletter-form">
+                    <input type="email" placeholder="Your Email">
+                    <button type="submit" class="newsletter-btn">Join</button>
+                </form>
+            </div>
+        </div>
+    
+        <div class="footer-bottom">
+            <p>&copy; 2026 Maju Jaya Enterprise. All Rights Reserved. Designed for the Love of Food.</p>
+        </div>
+    </footer>
+</div>
+   
+    <script src="script.js"></script>
+</body>
+</html>

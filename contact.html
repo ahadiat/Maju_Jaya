@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact Us | Maju Jaya</title>
+    <link rel="icon" type="image/png" href="https://pbs.twimg.com/media/G-6_N7IWMAApQCB?format=png&name=small">
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Lilex:ital,wght@0,100..700;1,100..700&family=Sour+Gummy:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <style>
+        :root {
+            --primary: #E63946;
+            --secondary: #F4A261;
+            --accent: #2A9D8F;
+            --background: #FFF8F0;
+            --dark: #2B2B2B;
+            --white: #FFFFFF;
+        }
+        body {
+           
+           background: var(--background);
+           color: var(--dark);
+           margin: 0;
+           padding: 100px 5% 50px; /* Space for Navbar */
+       }
+
+     
+
+     
+    </style>
+</head>
+<body>
+    <nav id="mainNav">
+        <a href="./index.html" class="logo">Maju <span>Jaya</span></a>
+    
+        <ul class="nav-links" id="navLinks">
+            <li><a href="./index.html">Home</a></li>
+            <li><a href="./product.html">Product</a></li>
+            <li><a href="./gallery.html">Gallery</a></li>
+            <li><a href="./contact.html">Contact</a></li>
+            <li><a href="./product.html" class="nav-cta">Order Online</a></li>
+        </ul>
+    
+        <div class="burger" onclick="toggleMenu()">
+            <i class="fas fa-bars"></i>
+        </div>
+    </nav>
+    <div class="container" >
+        <div class="contact-area">
+            <div class="contact-header">
+                <h1>Get in Touch</h1>
+                <p>Have a question about our snacks or bulk orders? Send us a message on WhatsApp!</p>
+            </div>
+            
+            <div class="contact-form">
+                <div class="form-group">
+                    <label for="contact-name">Your Name</label>
+                    <input type="text" id="contact-name" placeholder="Enter your name">
+                </div>
+                <div class="form-group">
+                    <label for="contact-message">Your Message</label>
+                    <textarea id="contact-message" rows="5" placeholder="What would you like to ask?"></textarea>
+                </div>
+                <button class="send-btn" onclick="sendInquiry()">
+                    <i class="fab fa-whatsapp"></i> Send Inquiry
+                </button>
+            </div>
+        </div>
+
+        <div class="social-section">
+            <h2>Join the Community</h2>
+            
+            <div class="info-item">
+                <div class="info-icon"><i class="fas fa-map-marker-alt"></i></div>
+                <div>
+                    <p style="margin:0; font-weight:600;">Location</p>
+                    <p style="margin:0; font-size:0.9rem; color:#666;">Kuala Terengganu, Malaysia</p>
+                </div>
+            </div>
+
+            <div class="info-item">
+                <div class="info-icon"><i class="fas fa-clock"></i></div>
+                <div>
+                    <p style="margin:0; font-weight:600;">Business Hours</p>
+                    <p style="margin:0; font-size:0.9rem; color:#666;">Mon - Sun: 10:00 AM - 10:00 PM</p>
+                </div>
+            </div>
+
+            <p style="margin-top: 40px; font-weight: 600;">Follow our daily cravings:</p>
+            <div class="social-grid">
+                <a href="https://www.facebook.com/share/1B22BQZrFL/?mibextid=wwXIfr" class="social-card fb">
+                    <i class="fab fa-facebook"></i>
+                    <span>Facebook</span>
+                </a>
+                <a href="https://www.instagram.com/keropokmajujaya?igsh=aDJpcDh3eHUyc2hz&utm_source=qr" class="social-card ig">
+                    <i class="fab fa-instagram"></i>
+                    <span>Instagram</span>
+                </a>
+                <a href="https://www.tiktok.com/@keropokmajujaya?_r=1&_t=ZS-933UFDIUuKD" class="social-card tt">
+                    <i class="fab fa-tiktok"></i>
+                    <span>TikTok</span>
+                </a>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
